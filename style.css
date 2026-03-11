@@ -1,0 +1,600 @@
+/* =========================
+   OSNOVNO
+   ========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+/* =========================
+   FADE-IN REVEAL (za sve sekcije osim headera)
+   ========================= */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid rgba(120, 70, 180, 0.12);
+  box-shadow: 0 14px 26px -18px rgba(130, 70, 190, 0.8);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5px 20px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+}
+
+.logo-placeholder img {
+  width: 520px;
+  height: auto;
+  display: block;
+}
+
+.logo-real img {
+  width: 280px;
+  height: 280px;
+  display: block;
+  object-fit: contain;
+}
+
+/* =========================
+   KORPA (92x92 krug) + BADGE
+   ========================= */
+.cart-link {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 92px;
+  height: 92px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  border: 1px solid rgba(130, 70, 190, 0.18);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 14px 26px -20px rgba(130, 70, 190, 0.45);
+
+  overflow: visible; /* ✅ KLJUČNO: da badge može da prelazi */
+  padding: 0;
+
+  text-decoration: none;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+
+  z-index: 10;
+}
+
+.cart-link:hover {
+  transform: translateY(calc(-50% - 4px));
+  border-color: rgba(130, 70, 190, 0.35);
+  box-shadow: 0 18px 38px -26px rgba(26, 16, 38, 0.55);
+}
+
+.cart-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 50%;
+}
+
+/* Badge broj na korpi */
+.cart-badge {
+  position: absolute;
+  right: -8px;
+  top: -8px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 999px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(130, 70, 190, 0.98);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+
+  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.55);
+  border: 2px solid #fff;
+
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* =========================
+   DUGMAD
+   ========================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: rgba(130, 70, 190, 0.92);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: rgba(130, 70, 190, 1);
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+.btn-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+/* =========================
+   NASLOVI SA LINIJAMA
+   ========================= */
+.section-title-lines {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.section-title-lines::before,
+.section-title-lines::after {
+  content: "";
+  height: 2px;
+  width: clamp(110px, 22vw, 260px);
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgba(130, 70, 190, 0),
+    rgba(130, 70, 190, 0.85),
+    rgba(130, 70, 190, 0)
+  );
+  box-shadow: 0 0 14px rgba(130, 70, 190, 0.22);
+  flex: 0 0 auto;
+}
+
+.lines-white::before,
+.lines-white::after {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 255, 255, 0)
+  );
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.18);
+}
+
+/* =========================
+   HERO
+   ========================= */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 92vh;
+  max-height: 980px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero-slider {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1100ms ease-in-out;
+  transform: scale(1.02);
+}
+
+.hero-bg.is-active {
+  opacity: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    60% 60% at 50% 40%,
+    rgba(130, 70, 190, 0.25),
+    rgba(0, 0, 0, 0.55)
+  );
+  z-index: 1;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 40px, 900px);
+  text-align: center;
+  color: #fff;
+  padding: 64px 10px;
+}
+
+.hero-title {
+  margin: 0 0 14px;
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-weight: 400;
+  font-size: clamp(54px, 7vw, 108px);
+  line-height: 1;
+  text-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
+}
+
+.hero-text {
+  margin: 0 auto 22px;
+  max-width: 68ch;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.hero-actions .btn {
+  padding: 14px 22px;
+  font-size: 15px;
+  border-radius: 14px;
+  box-shadow: 0 18px 44px -28px rgba(0, 0, 0, 0.55);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.hero-actions .btn:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 60px -34px rgba(0, 0, 0, 0.65);
+}
+
+/* =========================
+   O NAMA
+   ========================= */
+.about {
+  padding: 72px 20px;
+  background: #fff;
+}
+
+.about-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-title {
+  margin: 0 0 18px;
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-weight: 400;
+  font-size: clamp(52px, 5vw, 84px);
+  line-height: 1;
+  color: #2a163c;
+}
+
+.about-text {
+  margin: 0 auto 16px;
+  max-width: 70ch;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: rgba(26, 16, 38, 0.82);
+}
+
+/* =========================
+   ŠTA VIOLET NUDI
+   ========================= */
+.offers {
+  padding: 80px 20px;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(130, 70, 190, 0.06) 100%
+  );
+}
+
+.offers-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ✅ NOVO: da naslov "Šta Violet nudi" izgleda kao "O nama" */
+.offers-title {
+  margin: 0 0 18px;
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-weight: 400;
+  font-size: clamp(52px, 5vw, 84px);
+  line-height: 1;
+  color: #2a163c;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.section-script-title {
+  margin: 0 0 18px;
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-weight: 400;
+  font-size: clamp(52px, 5vw, 84px);
+  line-height: 1;
+  color: #2a163c;
+}
+
+.offers-lead {
+  margin: 0 auto 26px;
+  max-width: 70ch;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.65;
+  color: rgba(26, 16, 38, 0.82);
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 18px;
+  text-align: center;
+}
+
+.offer-card {
+  grid-column: span 6;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(130, 70, 190, 0.14);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 30px -22px rgba(26, 16, 38, 0.35);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.offer-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(130, 70, 190, 0.32);
+  box-shadow: 0 18px 48px -26px rgba(26, 16, 38, 0.55);
+}
+
+.offer-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(130, 70, 190, 0.06);
+  border: 1px solid rgba(130, 70, 190, 0.16);
+  box-shadow: 0 14px 34px -26px rgba(26, 16, 38, 0.45);
+  margin: 2px 0 12px;
+}
+
+.offer-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.offer-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2a163c;
+}
+
+.offer-text {
+  margin: 0;
+  max-width: 46ch;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: rgba(26, 16, 38, 0.82);
+}
+
+/* =========================
+   KONTAKT
+   ========================= */
+.contact {
+  padding: 88px 20px;
+  background: #fff;
+}
+
+.contact-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-title {
+  margin: 0 0 18px;
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-weight: 400;
+  font-size: clamp(52px, 5vw, 84px);
+  line-height: 1;
+  color: #2a163c;
+}
+
+.contact-lead {
+  margin: 0 auto 26px;
+  max-width: 70ch;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.65;
+  color: rgba(26, 16, 38, 0.82);
+}
+
+.contact-form {
+  margin: 0 auto;
+  max-width: 760px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(130, 70, 190, 0.14);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 18px 48px -34px rgba(26, 16, 38, 0.35);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.field {
+  grid-column: span 6;
+  display: grid;
+  gap: 8px;
+}
+
+.field--full {
+  grid-column: span 12;
+}
+
+.field-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(26, 16, 38, 0.7);
+}
+
+.field-input {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(130, 70, 190, 0.16);
+  background: rgba(130, 70, 190, 0.05);
+  padding: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+.field-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.form-actions {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+/* =========================
+   MOBILNI
+   ========================= */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    padding: 5px 15px 4px;
+  }
+
+  .logo-placeholder img {
+    width: 90vw;
+    max-width: 520px;
+  }
+
+  .logo-real img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .cart-link {
+    position: static;
+    transform: none;
+    margin-top: 10px;
+  }
+
+  .offers {
+    padding: 62px 16px;
+  }
+
+  .offer-card {
+    grid-column: span 12;
+  }
+
+  .contact {
+    padding: 72px 16px;
+  }
+
+  .field {
+    grid-column: span 12;
+  }
+}

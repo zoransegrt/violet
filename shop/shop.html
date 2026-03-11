@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop | Cvećara Violet</title>
+
+    <link rel="icon" type="image/png" href="/img/icon.png" />
+    <link rel="apple-touch-icon" href="/img/icon.png" />
+    <meta name="theme-color" content="#8246be" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+
+  <body>
+    <header class="site-header" role="banner" aria-label="Header">
+      <div class="header-inner">
+        <a
+          class="logo-slot logo-placeholder"
+          href="/index.html"
+          aria-label="Početna"
+        >
+          <img
+            class="logo-img placeholder-img"
+            src="/img/big-logo.png"
+            alt="Logo"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <a class="logo-slot logo-real" href="/index.html" aria-label="Početna">
+          <img
+            class="logo-img"
+            src="/img/mini-logo.png"
+            alt="Violet Florist"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <a class="cart-link" href="/korpa/korpa.html" aria-label="Korpa">
+          <img class="cart-icon" src="/img/korpa.png" alt="Korpa" />
+          <span class="cart-badge" data-cart-badge hidden>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="shop">
+      <section class="shop-hero reveal" aria-label="Shop hero">
+        <div class="shop-hero-inner">
+          <h1 class="shop-hero-title">Vi birate trenutak, mi dodajemo cvet.</h1>
+          <p class="shop-hero-subtitle">
+            Izaberi cvet ili buket, pa odaberi cveće i boju cveća.
+          </p>
+        </div>
+      </section>
+
+      <section class="shop-section reveal" aria-label="Ponuda">
+        <div class="shop-inner">
+          <h3 class="shop-subtitle">Pojedinačno cveće</h3>
+
+          <div class="cards-grid">
+            <!-- LALA -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Lala"
+              data-price-min="300"
+              data-price-max="350"
+              data-flower-colors="crvena,žuta,roze,bela,ljubičasta"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/lala.jpeg" alt="Lala" loading="lazy" />
+              </div>
+              <h4 class="product-title">Lala</h4>
+              <p class="product-desc">Sveža lala (po komadu).</p>
+
+              <div class="product-footer">
+                <span class="product-price">300–350 RSD / kom</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- RUŽA -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Ruža"
+              data-price-min="200"
+              data-price-max="300"
+              data-flower-colors="crvena,bela,roze,žuta,narandžasta"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/ruza.jpeg" alt="Ruža" loading="lazy" />
+              </div>
+              <h4 class="product-title">Ruža</h4>
+              <p class="product-desc">Klasična ruža (po komadu).</p>
+
+              <div class="product-footer">
+                <span class="product-price">200–300 RSD / kom</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- LJILJAN -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Ljiljan (grana)"
+              data-price-min="500"
+              data-price-max="600"
+              data-flower-colors="beli,roze,žuti"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/ljiljan.jpeg" alt="Ljiljan" loading="lazy" />
+              </div>
+              <h4 class="product-title">Ljiljan (grana)</h4>
+              <p class="product-desc">Elegantni ljiljan (po grani).</p>
+
+              <div class="product-footer">
+                <span class="product-price">500–600 RSD / grana</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- GERBER -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Gerber"
+              data-price-min="200"
+              data-price-max="250"
+              data-flower-colors="crveni,žuti,narandžasti,roze,beli"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/gerber.jpeg" alt="Gerber" loading="lazy" />
+              </div>
+              <h4 class="product-title">Gerber</h4>
+              <p class="product-desc">Veseo gerber (po komadu).</p>
+
+              <div class="product-footer">
+                <span class="product-price">200–250 RSD / kom</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- KARANFIL -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Karanfil"
+              data-price-min="120"
+              data-price-max="180"
+              data-flower-colors="crveni,beli,roze,žuti"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/karanfil.jpeg" alt="Karanfil" loading="lazy" />
+              </div>
+              <h4 class="product-title">Karanfil</h4>
+              <p class="product-desc">Karanfil (po komadu).</p>
+
+              <div class="product-footer">
+                <span class="product-price">120–180 RSD / kom</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- HRIZANTEMA -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Hrizantema"
+              data-price-min="200"
+              data-price-max="300"
+              data-flower-colors="bela,žuta,roze,ljubičasta"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img
+                  src="/img/hrizantema.jpeg"
+                  alt="Hrizantema"
+                  loading="lazy"
+                />
+              </div>
+              <h4 class="product-title">Hrizantema</h4>
+              <p class="product-desc">Hrizantema (po komadu/grani).</p>
+
+              <div class="product-footer">
+                <span class="product-price">200–300 RSD</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ORHIDEJA -->
+            <article
+              class="product-card js-product reveal"
+              data-title="Orhideja (u saksiji)"
+              data-price-min="1500"
+              data-price-max="3000"
+              data-flower-colors="bela,ljubičasta,roze,žuta"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img
+                  src="/img/orhideja.jpeg"
+                  alt="Orhideja u saksiji"
+                  loading="lazy"
+                />
+              </div>
+              <h4 class="product-title">Orhideja (u saksiji)</h4>
+              <p class="product-desc">
+                Orhideja u saksiji (poklon + dekoracija).
+              </p>
+
+              <div class="product-footer">
+                <span class="product-price">1.500–3.000 RSD</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Boja cveta</span>
+                  <select class="opt-select js-flower-color"></select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="shop-subtitle">Buketi (izaberi cveće)</h3>
+
+          <div class="cards-grid">
+            <!-- BUKET PO MERI -->
+            <article
+              class="product-card js-product js-bouquet reveal"
+              data-title="Buket po meri"
+              data-price="2500"
+              data-bouquet-flowers="ruže,lale,ljiljani,orhideje,gerberi,eustoma,karanfili,mešano sezonsko"
+              data-flower-colors="crvena,bela,roze,žuta,ljubičasta,mešano"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img src="/img/buket.jpeg" alt="Buket po meri" loading="lazy" />
+              </div>
+              <h4 class="product-title">Buket po meri</h4>
+              <p class="product-desc">
+                Izaberi cveće za buket, zatim boju cveća.
+              </p>
+
+              <div class="product-footer">
+                <span class="product-price">od 2.500 RSD</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Cveće u buketu</span>
+                  <select class="opt-select js-bouquet-flowers"></select>
+                </label>
+
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color" disabled>
+                    <option value="">Izaberi cveće prvo</option>
+                  </select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 51 RUŽA -->
+            <article
+              class="product-card js-product js-bouquet reveal"
+              data-title="Buket 51 ruža"
+              data-price="15500"
+              data-bouquet-flowers="ruže"
+              data-flower-colors="crvena,bela,roze,žuta"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img
+                  src="/img/51ruza.jpeg"
+                  alt="Buket 51 ruža"
+                  loading="lazy"
+                />
+              </div>
+              <h4 class="product-title">Buket 51 cvet</h4>
+              <p class="product-desc">Veliki buket — odaberi boju ruža.</p>
+
+              <div class="product-footer">
+                <span class="product-price">od 15.500 RSD</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Cveće u buketu</span>
+                  <select class="opt-select js-bouquet-flowers"></select>
+                </label>
+
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color" disabled>
+                    <option value="">Izaberi cveće prvo</option>
+                  </select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 101 RUŽA -->
+            <article
+              class="product-card js-product js-bouquet reveal"
+              data-title="Buket 101 ruža"
+              data-price="29500"
+              data-bouquet-flowers="ruže"
+              data-flower-colors="crvena,bela,roze"
+            >
+              <button class="card-hitarea js-toggle" type="button">
+                <span class="sr-only">Otvori opcije</span>
+              </button>
+
+              <div class="product-img">
+                <img
+                  src="/img/101ruza.jpeg"
+                  alt="Buket 101 ruža"
+                  loading="lazy"
+                />
+              </div>
+              <h4 class="product-title">Buket 101 cvet</h4>
+              <p class="product-desc">
+                Ekstra veliki buket — odaberi boju ruža.
+              </p>
+
+              <div class="product-footer">
+                <span class="product-price">od 29.500 RSD</span>
+                <span class="product-cta">Klikni za opcije</span>
+              </div>
+
+              <div class="product-options" hidden>
+                <label class="opt">
+                  <span class="opt-label">Cveće u buketu</span>
+                  <select class="opt-select js-bouquet-flowers"></select>
+                </label>
+
+                <label class="opt">
+                  <span class="opt-label">Boja cveća</span>
+                  <select class="opt-select js-flower-color" disabled>
+                    <option value="">Izaberi cveće prvo</option>
+                  </select>
+                </label>
+
+                <div class="opt-actions">
+                  <button class="btn btn-primary js-add-to-cart" type="button">
+                    Ubaci u korpu
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="shop.js"></script>
+  </body>
+</html>

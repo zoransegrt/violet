@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Korpa | Cvećara Violet</title>
+
+    <link rel="icon" type="image/png" href="/img/icon.png" />
+    <link rel="apple-touch-icon" href="/img/icon.png" />
+    <meta name="theme-color" content="#8246be" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="korpa.css" />
+  </head>
+
+  <body>
+    <header class="site-header" role="banner" aria-label="Header">
+      <div class="header-inner">
+        <a
+          class="logo-slot logo-placeholder"
+          href="/index.html"
+          aria-label="Početna"
+        >
+          <img
+            class="logo-img placeholder-img"
+            src="/img/big-logo.png"
+            alt="Logo"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <a class="logo-slot logo-real" href="/index.html" aria-label="Početna">
+          <img
+            class="logo-img"
+            src="/img/mini-logo.png"
+            alt="Violet Florist"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <a class="cart-link" href="korpa.html" aria-label="Korpa">
+          <img class="cart-icon" src="/img/korpa.png" alt="Korpa" />
+          <span class="cart-badge" data-cart-badge hidden>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="cart">
+      <section class="cart-hero" aria-label="Korpa">
+        <div class="cart-hero-inner">
+          <h1 class="cart-title">Korpa</h1>
+          <p class="cart-subtitle">
+            Pregled proizvoda koje si ubacio/la u korpu.
+          </p>
+        </div>
+      </section>
+
+      <section class="cart-section" aria-label="Sadržaj korpe">
+        <div class="cart-inner">
+          <div id="cartEmpty" class="empty" hidden>
+            <h2 class="empty-title">Korpa je prazna</h2>
+            <p class="empty-text">Dodaj cveće ili buket iz ponude.</p>
+            <div class="empty-actions">
+              <a class="btn btn-primary" href="/shop/shop.html">Idi u shop</a>
+            </div>
+          </div>
+
+          <div id="cartContent" class="cart-grid" hidden>
+            <div class="cart-items">
+              <div class="cart-items-head">
+                <h2 class="section-title">Stavke</h2>
+                <button class="btn btn-outline js-clear" type="button">
+                  Isprazni korpu
+                </button>
+              </div>
+
+              <div id="cartList" class="cart-list" aria-live="polite"></div>
+            </div>
+
+            <aside class="cart-summary" aria-label="Rezime">
+              <h2 class="section-title">Ukupno</h2>
+
+              <div class="summary-row">
+                <span>Broj komada</span>
+                <strong id="sumCount">0</strong>
+              </div>
+
+              <div class="summary-row">
+                <span>Ukupna cena</span>
+                <strong id="sumTotal">0 RSD</strong>
+              </div>
+
+              <p class="summary-note">
+                Napomena: Cene su informativne. Finalna cena zavisi od
+                dostupnosti, veličine aranžmana i dogovora.
+              </p>
+
+              <!-- ✅ AJAX forma (bez action/method) -->
+              <form class="order-form" id="orderForm" novalidate>
+                <div class="summary-actions">
+                  <a class="btn btn-outline" href="/shop/shop.html"
+                    >Nastavi kupovinu</a
+                  >
+                  <button
+                    class="btn btn-primary"
+                    id="checkoutBtn"
+                    type="submit"
+                  >
+                    Poruči
+                  </button>
+                </div>
+
+                <h3 class="order-form-title">Podaci za porudžbinu</h3>
+
+                <!-- ✅ Honeypot (bot trap) -->
+                <div class="hp-field" aria-hidden="true">
+                  <label>
+                    Ne popunjavaj ovo polje:
+                    <input
+                      type="text"
+                      name="_gotcha"
+                      tabindex="-1"
+                      autocomplete="off"
+                    />
+                  </label>
+                </div>
+
+                <label class="order-field">
+                  <span class="order-label">Ime i prezime *</span>
+                  <input
+                    class="order-input"
+                    type="text"
+                    name="fullName"
+                    autocomplete="name"
+                    required
+                    minlength="3"
+                  />
+                </label>
+
+                <label class="order-field">
+                  <span class="order-label">Email *</span>
+                  <input
+                    class="order-input"
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                </label>
+
+                <label class="order-field">
+                  <span class="order-label">Broj telefona *</span>
+                  <input
+                    class="order-input"
+                    type="tel"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                    minlength="6"
+                  />
+                </label>
+
+                <label class="order-field">
+                  <span class="order-label">Grad *</span>
+                  <input
+                    class="order-input"
+                    type="text"
+                    name="city"
+                    autocomplete="address-level2"
+                    required
+                    minlength="2"
+                    placeholder="npr. Šabac"
+                  />
+                </label>
+
+                <label class="order-field">
+                  <span class="order-label">Adresa *</span>
+                  <input
+                    class="order-input"
+                    type="text"
+                    name="address"
+                    autocomplete="street-address"
+                    required
+                    minlength="4"
+                    placeholder="Ulica i broj"
+                  />
+                </label>
+
+                <label class="order-field">
+                  <span class="order-label">Napomena (opciono)</span>
+                  <textarea
+                    class="order-input order-textarea"
+                    name="note"
+                    rows="3"
+                    placeholder="Npr. dostava posle 18h, boje, budžet..."
+                  ></textarea>
+                </label>
+
+                <p class="order-help">
+                  Polja sa zvezdicom (*) su obavezna da bi porudžbina bila
+                  poslata.
+                </p>
+              </form>
+
+              <div class="order-preview" data-order-preview hidden>
+                <h3 class="order-preview-title">Šta naručuješ</h3>
+                <pre class="order-preview-text" data-order-preview-text></pre>
+              </div>
+
+              <p class="order-success" data-order-success hidden>
+                Uspešno ste poručili.
+              </p>
+
+              <p class="order-error" data-order-error hidden>
+                Došlo je do greške pri slanju porudžbine. Pokušaj ponovo.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="korpa.js"></script>
+  </body>
+</html>

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cvećara Violet</title>
+
+    <link rel="icon" type="image/png" href="img/icon.png" />
+    <link rel="apple-touch-icon" href="img/icon.png" />
+    <meta name="theme-color" content="#8246be" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header" role="banner" aria-label="Header">
+      <div class="header-inner">
+        <a
+          class="logo-slot logo-placeholder"
+          href="index.html"
+          aria-label="Početna"
+        >
+          <img
+            class="logo-img placeholder-img"
+            src="img/big-logo.png"
+            alt="Logo"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <a class="logo-slot logo-real" href="index.html" aria-label="Početna">
+          <img
+            class="logo-img"
+            src="img/mini-logo.png"
+            alt="Violet Florist"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+
+        <!-- KORPA + BADGE -->
+        <a class="cart-link" href="/korpa/korpa.html" aria-label="Korpa">
+          <img class="cart-icon" src="img/korpa.png" alt="Korpa" />
+          <span class="cart-badge" data-cart-badge hidden>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- HERO -->
+      <section
+        class="hero reveal-on-scroll is-visible"
+        aria-label="Hero sekcija"
+      >
+        <div class="hero-slider" aria-hidden="true">
+          <img
+            class="hero-bg is-active"
+            src="img/roze-buket.png"
+            alt=""
+            loading="eager"
+            decoding="async"
+          />
+          <img
+            class="hero-bg"
+            src="img/crveni-buket.png"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="hero-bg"
+            src="img/zuti-buket.png"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <h1 class="hero-title section-title-lines lines-white">
+            Dobrodošli u cvećaru Violet
+          </h1>
+
+          <p class="hero-text">
+            U samom srcu Šapca — na oko 500 metara od centra — pravimo bukete,
+            aranžmane i poklone sa pažnjom, za svaki povod.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="shop/shop.html">Kupite ovde</a>
+            <a class="btn btn-ghost" href="#kontakt">Kontakt</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- O NAMA -->
+      <section
+        class="about reveal-on-scroll"
+        id="onama"
+        aria-label="O cvećari Violet"
+      >
+        <div class="about-inner">
+          <h2 class="about-title section-title-lines">O nama</h2>
+
+          <p class="about-text">
+            Cvećara Violet je mesto gde svaki buket ima svoju priču. Biramo
+            sveže cveće sa posebnom pažnjom i pravimo aranžmane koji prate tvoj
+            stil i povod.
+          </p>
+
+          <p class="about-text">
+            Bilo da ti treba buket za rođendan, godišnjicu, venčanje, slavu ili
+            samo da nekome ulepšaš dan — tu smo za tebe.
+          </p>
+        </div>
+      </section>
+
+      <!-- ŠTA NUDIMO -->
+      <section
+        class="offers reveal-on-scroll"
+        id="sta-nudi"
+        aria-label="Šta Violet nudi"
+      >
+        <div class="offers-inner">
+          <h2 class="offers-title section-title-lines">Šta Violet nudi</h2>
+
+          <p class="offers-lead">
+            Buketi, aranžmani i pokloni za svaki trenutak — uz brzu izradu i
+            dogovor po tvojoj meri.
+          </p>
+
+          <div class="offers-grid">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/mini1.jpeg"
+                  alt="Buket po meri"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="offer-title">Buket po meri</h3>
+              <p class="offer-text">
+                Biraj boje, stil i veličinu — mi pravimo buket kako si zamislio.
+              </p>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/mini2.jpeg"
+                  alt="Aranžmani"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="offer-title">Aranžmani</h3>
+              <p class="offer-text">
+                Venčanja, rođendani, slave — dekoracije koje podižu atmosferu.
+              </p>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/mini3.jpeg"
+                  alt="Cveće za svaki dan"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="offer-title">Cveće za svaki dan</h3>
+              <p class="offer-text">
+                Sveže cveće i mali znakovi pažnje — za ulepšavanje dana.
+              </p>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-img">
+                <img
+                  src="img/mini4.jpeg"
+                  alt="Brz dogovor"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="offer-title">Brz dogovor</h3>
+              <p class="offer-text">
+                Javi se, reci povod i budžet — mi predlažemo najbolje opcije.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAKT -->
+      <section
+        class="contact reveal-on-scroll"
+        id="kontakt"
+        aria-label="Kontakt"
+      >
+        <div class="contact-inner">
+          <h2 class="contact-title section-title-lines">Kontakt</h2>
+
+          <p class="contact-lead">
+            Pošalji nam poruku i javi šta ti treba — odgovaramo u najkraćem
+            roku.
+          </p>
+
+          <!-- ✅ AJAX kontakt forma -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Ime i prezime</span>
+                <input
+                  class="field-input"
+                  type="text"
+                  name="fullName"
+                  autocomplete="name"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Adresa</span>
+                <input
+                  class="field-input"
+                  type="text"
+                  name="address"
+                  autocomplete="street-address"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Broj telefona</span>
+                <input
+                  class="field-input"
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                />
+              </label>
+
+              <label class="field field--full">
+                <span class="field-label">Poruka</span>
+                <textarea
+                  class="field-input field-textarea"
+                  name="message"
+                  rows="6"
+                  required
+                ></textarea>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                Pošalji poruku
+              </button>
+
+              <!-- status poruke -->
+              <p
+                id="contactOk"
+                style="display: none; margin: 10px 0 0; font-weight: 700"
+              >
+                Poruka je poslata.
+              </p>
+              <p
+                id="contactErr"
+                style="
+                  display: none;
+                  margin: 10px 0 0;
+                  font-weight: 700;
+                  color: #b00020;
+                "
+              >
+                Greška pri slanju. Pokušaj ponovo.
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
